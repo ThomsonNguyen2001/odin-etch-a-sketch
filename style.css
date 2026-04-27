@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid {
+    flex: 1 0 20%;
+    width: auto;
+    border: 1px solid white;
+    background-color: black;
+    box-sizing: border-box;
+}
