@@ -1,3 +1,9 @@
+.gridButton {
+    display: flex;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
 .container {
     display: flex;
     flex-wrap: wrap;
@@ -9,4 +15,5 @@
     aspect-ratio : 1 / 1;
     border: 1px solid black;
     box-sizing: border-box;
+    opacity: 0.1;
 }
