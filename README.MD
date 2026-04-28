@@ -1,0 +1,1 @@
+This project helped me freshen up my css and javascript. I was able to learn about different properties and types in Javascript, and was also able to manipulaate the Document Object Model.
